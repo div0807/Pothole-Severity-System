@@ -1,0 +1,15 @@
+video,folder,frames,processing_fps,confirmed,dropped,conf,min_hits,depth,area_stat,weights
+1795091533514_cityRoad_potHoles-side.mp4,video,608,58.76,3,3,,3,False,,seg-n-s0
+1795337918_cityRoad_potHoles-side.mp4,app_1795337918,608,45.41,4,2,0.25,3,False,max,seg-n-s0
+1795338053_cityRoad_potHoles-side.mp4,app_1795338053,608,79.15,3,2,0.25,3,False,max,seg-n-s0
+1795338105_cityRoad_potHoles-side.mp4,app_1795338105,608,46.21,4,2,0.25,5,False,max,seg-n-s0
+1795338134_cityRoad_potHoles-side.mp4,app_1795338134,608,41.61,4,2,0.25,5,True,max,seg-n-s0
+1795454452_cityRoad_potHoles-side.mp4,app_1795454452,608,45.22,5,2,0.25,3,False,max,seg-n-s2
+1795454518_cityRoad_potHoles-side.mp4,app_1795454518,608,47.52,0,0,0.9,3,False,max,seg-n-s2
+1795542350_cityRoad_potHoles-side.mp4,app_1795542350,608,8.51,5,2,0.25,3,False,max,seg-n-s2
+1795675499_cityRoad_potHoles-side.mp4,app_1795675499,608,10.56,5,2,0.05,3,False,max,seg-n-s2
+1795675609_cityRoad_potHoles-side.mp4,app_1795675609,608,6.91,5,2,0.05,3,False,max,seg-n-s2
+1795675622_13834838_1920_1080_30fps.mp4,app_1795675622,675,3.52,78,13,0.25,3,False,max,seg-n-s2
+1795677996_13834838_1920_1080_30fps.mp4,app_1795677996,675,18.44,16,12,0.6,3,False,max,seg-n-s2
+1795678121_13834838_1920_1080_30fps.mp4,app_1795678121,675,12.15,78,13,0.25,3,False,max,seg-n-s2
+cityRoad_potHoles-side.mp4,video,608,8.66,4,2,0.25,3,True,max,seg-n-s0

@@ -1,0 +1,16 @@
+# Copy to data_seg.yaml and set the path. Use forward slashes, even on Windows.
+# (The data.yaml that Roboflow exports uses '../train/images', which breaks when the file is moved.)
+path: ......................................        # folder that contains train/ valid/ test/
+train: train/images
+val: valid/images                        # or: dup_report/valid_clean.txt  (leak-free list)
+test: test/images                        # or: dup_report/test_clean.txt
+
+nc: 3
+names: ['Manhole', 'Pothole', 'Unmarked Bump']
+
+roboflow:
+  workspace: gp-grakz
+  project: pothole-segmentation-g6hbh
+  version: 14
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gp-grakz/pothole-segmentation-g6hbh/dataset/14

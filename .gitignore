@@ -1,0 +1,48 @@
+# Environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Datasets and local dataset configs (see README for the download link)
+datasets/
+pothole_dataset/
+pothole_dataset_new/
+data.yaml
+data_seg.yaml
+dup_report/
+
+# Training outputs and model weights
+runs/
+weights/
+*.pt
+*.onnx
+
+# Local databases, videos and archives
+*.db
+*.mp4
+*.zip
+
+# Labelled evaluation images (CSV/JSON summaries are still uploaded)
+severity_eval/unsorted/
+severity_eval/green/
+severity_eval/yellow/
+severity_eval/red/
+severity_eval/skip/
+severity_eval_v1/
+
+# Old files, logs and drafts
+app_old.py
+evaluate_old.py
+kernel.errors*
+/check.*
+/RESULTS_FOR_REPORT.*
+/README_ADDITIONS.md
+/requirements_additions.txt
+
+# App uploads and empty ground-truth files
+data/uploads/
+dashcam_front_gt.csv
+dashcam_rear_gt.csv

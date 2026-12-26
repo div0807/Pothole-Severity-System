@@ -1,0 +1,17 @@
+conf,tracker,min_hits,confirmed_tracks,recall,precision,fragmentation,count_error,missed
+0.05,botsort,2,6,0.8,0.83,1.25,1,1
+0.1,botsort,2,6,0.8,0.83,1.25,1,1
+0.05,botsort,3,5,0.8,0.8,1.0,0,1
+0.1,botsort,3,5,0.8,0.8,1.0,0,1
+0.15,botsort,2,5,0.8,0.8,1.0,0,1
+0.15,botsort,3,5,0.8,0.8,1.0,0,1
+0.25,botsort,2,5,0.8,0.8,1.0,0,1
+0.25,botsort,3,5,0.8,0.8,1.0,0,1
+0.05,bytetrack,2,6,0.8,0.67,1.0,1,1
+0.1,bytetrack,2,6,0.8,0.67,1.0,1,1
+0.05,bytetrack,3,4,0.6,0.75,1.0,-1,1 3
+0.1,bytetrack,3,4,0.6,0.75,1.0,-1,1 3
+0.15,bytetrack,3,4,0.6,0.75,1.0,-1,1 3
+0.25,bytetrack,2,4,0.6,0.75,1.0,-1,1 3
+0.25,bytetrack,3,4,0.6,0.75,1.0,-1,1 3
+0.15,bytetrack,2,5,0.6,0.6,1.0,0,1 3

@@ -1,0 +1,594 @@
+{
+  "environment": {
+    "timestamp": "2026-12-03 16:04:44",
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+    "torch": "2.14.1+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "gpu_memory_gb": 4.0,
+    "ultralytics": "8.4.177"
+  },
+  "command": "make_results.py --weights runs/seg/ft-pothrgbd-s0/weights/best.pt --video-gt cityRoad_gt.csv=results/video/cityRoad_potHoles-side_tracks.csv",
+  "model": {
+    "weights": "runs/seg/ft-pothrgbd-s0/weights/best.pt",
+    "data": "datasets\\pothole_seg_v14\\dup_report\\data_clean.yaml",
+    "split": "test",
+    "device": "0",
+    "imgsz": 640,
+    "n_images": 314,
+    "box": {
+      "precision_at_max_f1": 0.45705204656427145,
+      "recall_at_max_f1": 0.734646281420057,
+      "map50": 0.5659534991399715,
+      "map50_95": 0.4250969023923643,
+      "per_class": {
+        "Pothole": {
+          "precision": 0.6314722821729392,
+          "recall": 0.8810572687224669,
+          "ap50": 0.8530555755012911,
+          "ap50_95": 0.6201978098260686
+        },
+        "Unmarked Bump": {
+          "precision": 0.2826318109556038,
+          "recall": 0.5882352941176471,
+          "ap50": 0.2788514227786519,
+          "ap50_95": 0.2299959949586599
+        }
+      }
+    },
+    "mask": {
+      "precision_at_max_f1": 0.4562627062115553,
+      "recall_at_max_f1": 0.7335449598341539,
+      "map50": 0.5649991604686442,
+      "map50_95": 0.3888376816935194,
+      "per_class": {
+        "Pothole": {
+          "precision": 0.6298936014675067,
+          "recall": 0.8788546255506607,
+          "ap50": 0.8512879748681543,
+          "ap50_95": 0.5749672488180153
+        },
+        "Unmarked Bump": {
+          "precision": 0.2826318109556038,
+          "recall": 0.5882352941176471,
+          "ap50": 0.2787103460691341,
+          "ap50_95": 0.2027081145690234
+        }
+      }
+    },
+    "operating_point": {
+      "conf": 0.25,
+      "iou": 0.5,
+      "precision": 0.6451612903225806,
+      "recall": 0.8492569002123143,
+      "f1": 0.7332722273143903,
+      "tp": 400,
+      "fp": 220,
+      "fn": 71,
+      "per_class": {
+        "Manhole": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0
+        },
+        "Pothole": {
+          "precision": 0.6572847682119205,
+          "recall": 0.8744493392070485,
+          "f1": 0.7504725897920604,
+          "tp": 397,
+          "fp": 207,
+          "fn": 57
+        },
+        "Unmarked Bump": {
+          "precision": 0.21428571428571427,
+          "recall": 0.17647058823529413,
+          "f1": 0.1935483870967742,
+          "tp": 3,
+          "fp": 11,
+          "fn": 14
+        }
+      }
+    },
+    "speed": {
+      "images": 60,
+      "preprocess_ms": 0.9710816667090209,
+      "inference_ms": 9.805399999974421,
+      "postprocess_ms": 2.080036666666274,
+      "total_ms": 12.856518333349717,
+      "wall_ms_per_image": 15.294839999993808,
+      "fps": 77.78155594473871
+    }
+  },
+  "model_cpu_speed": {
+    "images": 60,
+    "preprocess_ms": 1.8671783333047642,
+    "inference_ms": 51.05230166659567,
+    "postprocess_ms": 4.284541666735701,
+    "total_ms": 57.20402166663613,
+    "wall_ms_per_image": 61.87993000000157,
+    "fps": 17.48128839310687
+  },
+  "severity": {
+    "available": true,
+    "rule_source": "severity.py",
+    "labelled_images": 143,
+    "rules": {
+      "current rule on area_mask": {
+        "images": 143,
+        "no_detection": 2,
+        "accuracy_no_detection_counted_wrong": 0.594,
+        "accuracy_detected_only": 0.603,
+        "macro_f1": 0.601,
+        "mean_abs_error_in_levels": 0.447,
+        "quadratic_weighted_kappa": 0.486,
+        "per_class": {
+          "green": {
+            "precision": 0.706,
+            "recall": 0.421,
+            "f1": 0.527,
+            "support": 57
+          },
+          "yellow": {
+            "precision": 0.539,
+            "recall": 0.732,
+            "f1": 0.621,
+            "support": 56
+          },
+          "red": {
+            "precision": 0.645,
+            "recall": 0.667,
+            "f1": 0.656,
+            "support": 30
+          }
+        },
+        "confusion_true_by_predicted": {
+          "green": {
+            "green": 24,
+            "yellow": 26,
+            "red": 7,
+            "none": 0
+          },
+          "yellow": {
+            "green": 10,
+            "yellow": 41,
+            "red": 4,
+            "none": 1
+          },
+          "red": {
+            "green": 0,
+            "yellow": 9,
+            "red": 20,
+            "none": 1
+          }
+        }
+      },
+      "current rule on area_box": {
+        "images": 143,
+        "no_detection": 2,
+        "accuracy_no_detection_counted_wrong": 0.517,
+        "accuracy_detected_only": 0.525,
+        "macro_f1": 0.488,
+        "mean_abs_error_in_levels": 0.553,
+        "quadratic_weighted_kappa": 0.333,
+        "per_class": {
+          "green": {
+            "precision": 0.818,
+            "recall": 0.158,
+            "f1": 0.265,
+            "support": 57
+          },
+          "yellow": {
+            "precision": 0.494,
+            "recall": 0.786,
+            "f1": 0.607,
+            "support": 56
+          },
+          "red": {
+            "precision": 0.512,
+            "recall": 0.7,
+            "f1": 0.592,
+            "support": 30
+          }
+        },
+        "confusion_true_by_predicted": {
+          "green": {
+            "green": 9,
+            "yellow": 37,
+            "red": 11,
+            "none": 0
+          },
+          "yellow": {
+            "green": 2,
+            "yellow": 44,
+            "red": 9,
+            "none": 1
+          },
+          "red": {
+            "green": 0,
+            "yellow": 8,
+            "red": 21,
+            "none": 1
+          }
+        }
+      }
+    },
+    "holdout_images": 141,
+    "holdout_reps": 200,
+    "holdout_comparison": [
+      {
+        "variant": "area_mask",
+        "f1_mean": 0.549,
+        "f1_sd": 0.056,
+        "gain_vs_baseline": 0.048,
+        "win_rate": 0.835,
+        "spearman": 0.431
+      },
+      {
+        "variant": "rho_zoom",
+        "f1_mean": 0.518,
+        "f1_sd": 0.05,
+        "gain_vs_baseline": 0.017,
+        "win_rate": 0.575,
+        "spearman": 0.287
+      },
+      {
+        "variant": "area_box",
+        "f1_mean": 0.501,
+        "f1_sd": 0.062,
+        "gain_vs_baseline": 0.0,
+        "win_rate": 0.0,
+        "spearman": 0.405
+      },
+      {
+        "variant": "old_contrast",
+        "f1_mean": 0.488,
+        "f1_sd": 0.05,
+        "gain_vs_baseline": -0.013,
+        "win_rate": 0.415,
+        "spearman": 0.397
+      },
+      {
+        "variant": "area x rho_t0",
+        "f1_mean": 0.466,
+        "f1_sd": 0.052,
+        "gain_vs_baseline": -0.034,
+        "win_rate": 0.32,
+        "spearman": 0.132
+      },
+      {
+        "variant": "rho_shift",
+        "f1_mean": 0.432,
+        "f1_sd": 0.052,
+        "gain_vs_baseline": -0.068,
+        "win_rate": 0.19,
+        "spearman": 0.319
+      },
+      {
+        "variant": "rho_t0",
+        "f1_mean": 0.374,
+        "f1_sd": 0.05,
+        "gain_vs_baseline": -0.126,
+        "win_rate": 0.065,
+        "spearman": 0.039
+      }
+    ]
+  },
+  "tracking": {
+    "available": true,
+    "clips": [
+      {
+        "clip": "cityRoad_potHoles-side",
+        "tracks_scored": "confirmed",
+        "real_potholes": 5,
+        "tracks": 4,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 1.0,
+        "fragmentation": 1.0,
+        "count_error": -1,
+        "missed_ids": "1",
+        "false_track_ids": "-"
+      },
+      {
+        "clip": "cityRoad_potHoles-side",
+        "tracks_scored": "all",
+        "real_potholes": 5,
+        "tracks": 6,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 0.67,
+        "fragmentation": 1.0,
+        "count_error": 1,
+        "missed_ids": "1",
+        "false_track_ids": "1 3"
+      }
+    ],
+    "overall_micro": {
+      "confirmed": {
+        "real_potholes": 5,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 1.0
+      },
+      "all": {
+        "real_potholes": 5,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 0.67
+      }
+    },
+    "margin_frames": 10
+  },
+  "video_runs": [
+    {
+      "video": "1795091533514_cityRoad_potHoles-side.mp4",
+      "folder": "video",
+      "frames": 608,
+      "processing_fps": 58.76,
+      "confirmed": 3,
+      "dropped": 3,
+      "conf": null,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": null,
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795337918_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795337918",
+      "frames": 608,
+      "processing_fps": 45.41,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338053_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338053",
+      "frames": 608,
+      "processing_fps": 79.15,
+      "confirmed": 3,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338105_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338105",
+      "frames": 608,
+      "processing_fps": 46.21,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 5,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338134_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338134",
+      "frames": 608,
+      "processing_fps": 41.61,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 5,
+      "depth": true,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795454452_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795454452",
+      "frames": 608,
+      "processing_fps": 45.22,
+      "confirmed": 5,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795454518_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795454518",
+      "frames": 608,
+      "processing_fps": 47.52,
+      "confirmed": 0,
+      "dropped": 0,
+      "conf": 0.9,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795542350_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795542350",
+      "frames": 608,
+      "processing_fps": 8.51,
+      "confirmed": 5,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795675499_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795675499",
+      "frames": 608,
+      "processing_fps": 10.56,
+      "confirmed": 5,
+      "dropped": 2,
+      "conf": 0.05,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795675609_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795675609",
+      "frames": 608,
+      "processing_fps": 6.91,
+      "confirmed": 5,
+      "dropped": 2,
+      "conf": 0.05,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795675622_13834838_1920_1080_30fps.mp4",
+      "folder": "app_1795675622",
+      "frames": 675,
+      "processing_fps": 3.52,
+      "confirmed": 78,
+      "dropped": 13,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795677996_13834838_1920_1080_30fps.mp4",
+      "folder": "app_1795677996",
+      "frames": 675,
+      "processing_fps": 18.44,
+      "confirmed": 16,
+      "dropped": 12,
+      "conf": 0.6,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "1795678121_13834838_1920_1080_30fps.mp4",
+      "folder": "app_1795678121",
+      "frames": 675,
+      "processing_fps": 12.15,
+      "confirmed": 78,
+      "dropped": 13,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s2"
+    },
+    {
+      "video": "cityRoad_potHoles-side.mp4",
+      "folder": "video",
+      "frames": 608,
+      "processing_fps": 8.66,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": true,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    }
+  ],
+  "dataset": {
+    "root": "datasets/pothole_seg_v14",
+    "splits": {
+      "train": {
+        "images": 2690,
+        "images_without_labels": 19,
+        "instances": 10338,
+        "by_class": {
+          "Pothole": 10272,
+          "Manhole": 40,
+          "Unmarked Bump": 26
+        }
+      },
+      "valid": {
+        "images": 300,
+        "images_without_labels": 8,
+        "instances": 566,
+        "by_class": {
+          "Manhole": 5,
+          "Pothole": 560,
+          "Unmarked Bump": 1
+        }
+      },
+      "test": {
+        "images": 354,
+        "images_without_labels": 6,
+        "instances": 579,
+        "by_class": {
+          "Pothole": 561,
+          "Unmarked Bump": 17,
+          "Manhole": 1
+        }
+      }
+    },
+    "clean": {
+      "valid_clean_images": 249,
+      "test_clean_images": 314,
+      "duplicate_check_summary": "Near-duplicate check (dHash 16x16, threshold <= 12 of 256 bits)\n\nvalid: 51 of 300 images (17.0%) have a near-duplicate in train\n    distance to nearest train image: median 84, <=6: 35, <=12: 51, <=20: 56\ntest: 40 of 354 images (11.3%) have a near-duplicate in train\n    distance to nearest train image: median 89, <=6: 30, <=12: 40, <=20: 45\ntest: 15 of 354 images have a near-duplicate in valid\nseverity_eval: 4 of 103 images have a near-duplicate in train (if high, do not use these images to test a model trained on this dataset)\ntrain: 129 of 2690 images have a near-duplicate elsewhere in train (expected when augmented copies were exported)"
+    }
+  },
+  "training": {
+    "run_dir": "runs\\seg\\ft-pothrgbd-s0",
+    "task": "segment",
+    "model": "runs/segment/runs/seg/seg-n-s0/weights/best.pt",
+    "epochs": 25,
+    "batch": 8,
+    "imgsz": 640,
+    "seed": 0,
+    "optimizer": "auto",
+    "pretrained": true,
+    "patience": 10,
+    "workers": 2,
+    "data": "datasets/pothrgbd/finetune_mix.yaml",
+    "epochs_completed": 25,
+    "training_time_minutes": 31.3,
+    "best_epoch_by_fitness": 25,
+    "metrics_at_best_epoch (validation split)": {
+      "metrics/precision(B)": 0.6059,
+      "metrics/recall(B)": 0.4931,
+      "metrics/mAP50(B)": 0.5245,
+      "metrics/mAP50-95(B)": 0.3926,
+      "metrics/precision(M)": 0.607,
+      "metrics/recall(M)": 0.4943,
+      "metrics/mAP50(M)": 0.5327,
+      "metrics/mAP50-95(M)": 0.4019
+    },
+    "metrics_at_last_epoch (validation split)": {
+      "metrics/precision(B)": 0.6059,
+      "metrics/recall(B)": 0.4931,
+      "metrics/mAP50(B)": 0.5245,
+      "metrics/mAP50-95(B)": 0.3926,
+      "metrics/precision(M)": 0.607,
+      "metrics/recall(M)": 0.4943,
+      "metrics/mAP50(M)": 0.5327,
+      "metrics/mAP50-95(M)": 0.4019
+    }
+  },
+  "tests": {
+    "available": true,
+    "passed": 23,
+    "failed": 0,
+    "all_passed": true
+  }
+}

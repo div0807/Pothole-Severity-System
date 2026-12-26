@@ -1,0 +1,10 @@
+# Copy your existing dataset's data.yaml here and name it data.yaml.
+# Keep the paths and class names matching your actual extracted dataset.
+# Example only:
+path: ....................
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Potholes']

@@ -1,0 +1,3 @@
+conf,tracker,min_hits,confirmed_tracks,recall,precision,fragmentation,count_error,missed
+0.25,botsort,2,5,0.8,0.8,1.0,0,1
+0.25,botsort,3,5,0.8,0.8,1.0,0,1

@@ -1,0 +1,4 @@
+class,precision,recall,f1,tp,fp,fn
+Manhole,0.0,0.0,0.0,0,2,0
+Pothole,0.657,0.874,0.75,397,207,57
+Unmarked Bump,0.214,0.176,0.194,3,11,14

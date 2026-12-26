@@ -1,0 +1,10 @@
+rule,macro_f1,f1_sd,accuracy,mean_error_levels,predicted_green,predicted_yellow,predicted_red
+Milestone-1 thresholds 8 % / 25 % (fixed),0.283,0.084,0.361,0.805,73%,15%,12%
+seed-0 tuned thresholds 0.77 % / 7.34 % (fixed),0.505,0.087,0.511,0.602,22%,49%,29%
+area thresholds re-fitted on this model's masks,0.501,0.086,0.511,0.633,20%,43%,37%
+"logistic regression, area only",0.471,0.068,0.492,0.683,17%,48%,35%
+"logistic regression, 4 features",0.606,0.084,0.618,0.545,32%,35%,33%
+"logistic regression, 4 features, C=0.3",0.578,0.09,0.589,0.59,29%,35%,35%
+"ordinal monotone forest, area only",0.473,0.091,0.478,0.656,24%,42%,34%
+"ordinal monotone forest, 4 features",0.717,0.096,0.742,0.371,41%,39%,20%
+"random forest, 4 features",0.748,0.094,0.756,0.343,36%,32%,32%

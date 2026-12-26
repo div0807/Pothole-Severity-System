@@ -1,0 +1,46 @@
+[
+  {
+    "model": "YOLOv8n-seg seed 0",
+    "mask_ap50": 0.828,
+    "mask_ap50_95": 0.562,
+    "box_ap50": 0.835,
+    "box_ap50_95": 0.606,
+    "gpu_ms": 26.4,
+    "weights_mb": 7.0,
+    "cpu_ms": 116.5,
+    "params_m": 3.4
+  },
+  {
+    "model": "YOLOv8n-seg seed 1",
+    "mask_ap50": 0.845,
+    "mask_ap50_95": 0.573,
+    "box_ap50": 0.846,
+    "box_ap50_95": 0.626,
+    "gpu_ms": 25.6,
+    "weights_mb": 7.0,
+    "cpu_ms": 116.8,
+    "params_m": 3.4
+  },
+  {
+    "model": "YOLOv8n-seg seed 2",
+    "mask_ap50": 0.839,
+    "mask_ap50_95": 0.566,
+    "box_ap50": 0.839,
+    "box_ap50_95": 0.61,
+    "gpu_ms": 25.1,
+    "weights_mb": 7.0,
+    "cpu_ms": 125.5,
+    "params_m": 3.4
+  },
+  {
+    "model": "RF-DETR-Seg Nano",
+    "mask_ap50": 0.826,
+    "mask_ap50_95": 0.561,
+    "box_ap50": 0.834,
+    "box_ap50_95": 0.591,
+    "gpu_ms": 53.2,
+    "weights_mb": 133.4,
+    "cpu_ms": 374.1,
+    "params_m": 33.3
+  }
+]

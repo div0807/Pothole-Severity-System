@@ -1,0 +1,482 @@
+{
+  "environment": {
+    "timestamp": "2026-11-23 14:33:52",
+    "python": "3.13.7",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+    "torch": "2.14.1+cu132",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "gpu_memory_gb": 4.0,
+    "ultralytics": "8.4.177"
+  },
+  "command": "make_results.py --video-gt cityRoad_gt.csv=results\\video\\cityRoad_potHoles-side_tracks.csv",
+  "model": {
+    "weights": "runs\\segment\\runs\\seg\\seg-n-s0\\weights\\best.pt",
+    "data": "datasets\\pothole_seg_v14\\dup_report\\data_clean.yaml",
+    "split": "test",
+    "device": "0",
+    "imgsz": 640,
+    "n_images": 314,
+    "box": {
+      "precision_at_max_f1": 0.35534436646536705,
+      "recall_at_max_f1": 0.7967999909219274,
+      "map50": 0.5361594986741547,
+      "map50_95": 0.3903424200118134,
+      "per_class": {
+        "Pothole": {
+          "precision": 0.4915020876500284,
+          "recall": 0.9162995594713657,
+          "ap50": 0.8505243150869003,
+          "ap50_95": 0.6091234106739197
+        },
+        "Unmarked Bump": {
+          "precision": 0.2191866452807057,
+          "recall": 0.6773004223724892,
+          "ap50": 0.2217946822614091,
+          "ap50_95": 0.17156142934970703
+        }
+      }
+    },
+    "mask": {
+      "precision_at_max_f1": 0.3529813756593573,
+      "recall_at_max_f1": 0.7923947045783151,
+      "map50": 0.5324390736110057,
+      "map50_95": 0.3680061625638367,
+      "per_class": {
+        "Pothole": {
+          "precision": 0.4867761060380089,
+          "recall": 0.9074889867841409,
+          "ap50": 0.8415777035651352,
+          "ap50_95": 0.5837801602836048
+        },
+        "Unmarked Bump": {
+          "precision": 0.2191866452807057,
+          "recall": 0.6773004223724892,
+          "ap50": 0.2233004436568763,
+          "ap50_95": 0.15223216484406848
+        }
+      }
+    },
+    "operating_point": {
+      "conf": 0.25,
+      "iou": 0.5,
+      "precision": 0.6933085501858736,
+      "recall": 0.7919320594479831,
+      "f1": 0.7393458870168483,
+      "tp": 373,
+      "fp": 165,
+      "fn": 98,
+      "per_class": {
+        "Pothole": {
+          "precision": 0.6933085501858736,
+          "recall": 0.8215859030837004,
+          "f1": 0.752016129032258,
+          "tp": 373,
+          "fp": 165,
+          "fn": 81
+        },
+        "Unmarked Bump": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 17
+        }
+      }
+    },
+    "speed": {
+      "images": 60,
+      "preprocess_ms": 3.551985000001423,
+      "inference_ms": 39.134934999997505,
+      "postprocess_ms": 8.540733333334552,
+      "total_ms": 51.22765333333348,
+      "wall_ms_per_image": 61.485393333333604,
+      "fps": 19.520706784929125
+    }
+  },
+  "model_cpu_speed": {
+    "images": 60,
+    "preprocess_ms": 6.065016666665694,
+    "inference_ms": 173.77192166666572,
+    "postprocess_ms": 11.739786666667365,
+    "total_ms": 191.57672499999882,
+    "wall_ms_per_image": 204.70481666666655,
+    "fps": 5.219840771367222
+  },
+  "severity": {
+    "available": true,
+    "rule_source": "severity.py",
+    "labelled_images": 67,
+    "rules": {
+      "current rule on area_mask": {
+        "images": 67,
+        "no_detection": 7,
+        "accuracy_no_detection_counted_wrong": 0.493,
+        "accuracy_detected_only": 0.55,
+        "macro_f1": 0.483,
+        "mean_abs_error_in_levels": 0.567,
+        "quadratic_weighted_kappa": 0.417,
+        "per_class": {
+          "green": {
+            "precision": 0.526,
+            "recall": 0.8,
+            "f1": 0.635,
+            "support": 25
+          },
+          "yellow": {
+            "precision": 0.583,
+            "recall": 0.304,
+            "f1": 0.4,
+            "support": 23
+          },
+          "red": {
+            "precision": 0.6,
+            "recall": 0.316,
+            "f1": 0.414,
+            "support": 19
+          }
+        },
+        "confusion_true_by_predicted": {
+          "green": {
+            "green": 20,
+            "yellow": 1,
+            "red": 0,
+            "none": 4
+          },
+          "yellow": {
+            "green": 11,
+            "yellow": 7,
+            "red": 4,
+            "none": 1
+          },
+          "red": {
+            "green": 7,
+            "yellow": 4,
+            "red": 6,
+            "none": 2
+          }
+        }
+      },
+      "current rule on area_box": {
+        "images": 67,
+        "no_detection": 7,
+        "accuracy_no_detection_counted_wrong": 0.493,
+        "accuracy_detected_only": 0.55,
+        "macro_f1": 0.506,
+        "mean_abs_error_in_levels": 0.533,
+        "quadratic_weighted_kappa": 0.448,
+        "per_class": {
+          "green": {
+            "precision": 0.593,
+            "recall": 0.64,
+            "f1": 0.615,
+            "support": 25
+          },
+          "yellow": {
+            "precision": 0.5,
+            "recall": 0.435,
+            "f1": 0.465,
+            "support": 23
+          },
+          "red": {
+            "precision": 0.538,
+            "recall": 0.368,
+            "f1": 0.438,
+            "support": 19
+          }
+        },
+        "confusion_true_by_predicted": {
+          "green": {
+            "green": 16,
+            "yellow": 5,
+            "red": 0,
+            "none": 4
+          },
+          "yellow": {
+            "green": 6,
+            "yellow": 10,
+            "red": 6,
+            "none": 1
+          },
+          "red": {
+            "green": 5,
+            "yellow": 5,
+            "red": 7,
+            "none": 2
+          }
+        }
+      }
+    },
+    "holdout_images": 60,
+    "holdout_reps": 200,
+    "holdout_comparison": [
+      {
+        "variant": "rho_zoom",
+        "f1_mean": 0.502,
+        "f1_sd": 0.078,
+        "gain_vs_baseline": 0.049,
+        "win_rate": 0.68,
+        "spearman": 0.531
+      },
+      {
+        "variant": "old_contrast",
+        "f1_mean": 0.492,
+        "f1_sd": 0.073,
+        "gain_vs_baseline": 0.04,
+        "win_rate": 0.66,
+        "spearman": 0.567
+      },
+      {
+        "variant": "area x rho_t0",
+        "f1_mean": 0.468,
+        "f1_sd": 0.069,
+        "gain_vs_baseline": 0.015,
+        "win_rate": 0.585,
+        "spearman": 0.541
+      },
+      {
+        "variant": "area_mask",
+        "f1_mean": 0.46,
+        "f1_sd": 0.069,
+        "gain_vs_baseline": 0.007,
+        "win_rate": 0.48,
+        "spearman": 0.508
+      },
+      {
+        "variant": "rho_t0",
+        "f1_mean": 0.454,
+        "f1_sd": 0.082,
+        "gain_vs_baseline": 0.001,
+        "win_rate": 0.495,
+        "spearman": 0.432
+      },
+      {
+        "variant": "area_box",
+        "f1_mean": 0.453,
+        "f1_sd": 0.077,
+        "gain_vs_baseline": 0.0,
+        "win_rate": 0.0,
+        "spearman": 0.472
+      },
+      {
+        "variant": "rho_shift",
+        "f1_mean": 0.419,
+        "f1_sd": 0.077,
+        "gain_vs_baseline": -0.034,
+        "win_rate": 0.385,
+        "spearman": 0.197
+      }
+    ]
+  },
+  "tracking": {
+    "available": true,
+    "clips": [
+      {
+        "clip": "cityRoad_potHoles-side",
+        "tracks_scored": "confirmed",
+        "real_potholes": 5,
+        "tracks": 4,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 1.0,
+        "fragmentation": 1.0,
+        "count_error": -1,
+        "missed_ids": "1",
+        "false_track_ids": "-"
+      },
+      {
+        "clip": "cityRoad_potHoles-side",
+        "tracks_scored": "all",
+        "real_potholes": 5,
+        "tracks": 6,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 0.67,
+        "fragmentation": 1.0,
+        "count_error": 1,
+        "missed_ids": "1",
+        "false_track_ids": "1 3"
+      }
+    ],
+    "overall_micro": {
+      "confirmed": {
+        "real_potholes": 5,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 1.0
+      },
+      "all": {
+        "real_potholes": 5,
+        "found": 4,
+        "recall": 0.8,
+        "precision": 0.67
+      }
+    },
+    "margin_frames": 10
+  },
+  "video_runs": [
+    {
+      "video": "1795091533514_cityRoad_potHoles-side.mp4",
+      "folder": "video",
+      "frames": 608,
+      "processing_fps": 58.76,
+      "confirmed": 3,
+      "dropped": 3,
+      "conf": null,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": null,
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795337918_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795337918",
+      "frames": 608,
+      "processing_fps": 45.41,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338053_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338053",
+      "frames": 608,
+      "processing_fps": 79.15,
+      "confirmed": 3,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338105_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338105",
+      "frames": 608,
+      "processing_fps": 46.21,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 5,
+      "depth": false,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "1795338134_cityRoad_potHoles-side.mp4",
+      "folder": "app_1795338134",
+      "frames": 608,
+      "processing_fps": 41.61,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 5,
+      "depth": true,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    },
+    {
+      "video": "cityRoad_potHoles-side.mp4",
+      "folder": "video",
+      "frames": 608,
+      "processing_fps": 8.66,
+      "confirmed": 4,
+      "dropped": 2,
+      "conf": 0.25,
+      "min_hits": 3,
+      "depth": true,
+      "area_stat": "max",
+      "weights": "seg-n-s0"
+    }
+  ],
+  "dataset": {
+    "root": "datasets/pothole_seg_v14",
+    "splits": {
+      "train": {
+        "images": 2690,
+        "images_without_labels": 19,
+        "instances": 10338,
+        "by_class": {
+          "Pothole": 10272,
+          "Manhole": 40,
+          "Unmarked Bump": 26
+        }
+      },
+      "valid": {
+        "images": 300,
+        "images_without_labels": 8,
+        "instances": 566,
+        "by_class": {
+          "Manhole": 5,
+          "Pothole": 560,
+          "Unmarked Bump": 1
+        }
+      },
+      "test": {
+        "images": 354,
+        "images_without_labels": 6,
+        "instances": 579,
+        "by_class": {
+          "Pothole": 561,
+          "Unmarked Bump": 17,
+          "Manhole": 1
+        }
+      }
+    },
+    "clean": {
+      "valid_clean_images": 249,
+      "test_clean_images": 314,
+      "duplicate_check_summary": "Near-duplicate check (dHash 16x16, threshold <= 12 of 256 bits)\n\nvalid: 51 of 300 images (17.0%) have a near-duplicate in train\n    distance to nearest train image: median 84, <=6: 35, <=12: 51, <=20: 56\ntest: 40 of 354 images (11.3%) have a near-duplicate in train\n    distance to nearest train image: median 89, <=6: 30, <=12: 40, <=20: 45\ntest: 15 of 354 images have a near-duplicate in valid\nseverity_eval: 4 of 103 images have a near-duplicate in train (if high, do not use these images to test a model trained on this dataset)\ntrain: 129 of 2690 images have a near-duplicate elsewhere in train (expected when augmented copies were exported)"
+    }
+  },
+  "training": {
+    "run_dir": "runs\\segment\\runs\\seg\\seg-n-s0",
+    "task": "segment",
+    "model": "yolov8n-seg.pt",
+    "epochs": 80,
+    "batch": 8,
+    "imgsz": 640,
+    "seed": 0,
+    "optimizer": "auto",
+    "pretrained": true,
+    "patience": 25,
+    "workers": 2,
+    "data": ".\\datasets\\pothole_seg_v14\\dup_report\\data_clean.yaml",
+    "epochs_completed": 80,
+    "training_time_minutes": 141.9,
+    "best_epoch_by_fitness": 56,
+    "metrics_at_best_epoch (validation split)": {
+      "metrics/precision(B)": 0.9419,
+      "metrics/recall(B)": 0.4864,
+      "metrics/mAP50(B)": 0.5238,
+      "metrics/mAP50-95(B)": 0.4038,
+      "metrics/precision(M)": 0.9435,
+      "metrics/recall(M)": 0.4875,
+      "metrics/mAP50(M)": 0.5253,
+      "metrics/mAP50-95(M)": 0.3891
+    },
+    "metrics_at_last_epoch (validation split)": {
+      "metrics/precision(B)": 0.8691,
+      "metrics/recall(B)": 0.3867,
+      "metrics/mAP50(B)": 0.4897,
+      "metrics/mAP50-95(B)": 0.3497,
+      "metrics/precision(M)": 0.871,
+      "metrics/recall(M)": 0.386,
+      "metrics/mAP50(M)": 0.4903,
+      "metrics/mAP50-95(M)": 0.3608
+    }
+  },
+  "tests": {
+    "available": true,
+    "passed": 23,
+    "failed": 0,
+    "all_passed": true
+  }
+}

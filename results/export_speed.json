@@ -1,0 +1,42 @@
+[
+  {
+    "format": "PyTorch FP32",
+    "size_mb": 7.0,
+    "ms_per_image": 56.4,
+    "fps": 17.7,
+    "box_ap50": 0.853,
+    "box_ap50_95": 0.62,
+    "mask_ap50": 0.851,
+    "mask_ap50_95": 0.575
+  },
+  {
+    "format": "ONNX FP32",
+    "size_mb": 13.8,
+    "ms_per_image": 57.6,
+    "fps": 17.3,
+    "box_ap50": 0.851,
+    "box_ap50_95": 0.618,
+    "mask_ap50": 0.848,
+    "mask_ap50_95": 0.575
+  },
+  {
+    "format": "OpenVINO FP32",
+    "size_mb": 13.9,
+    "ms_per_image": 92.9,
+    "fps": 10.8,
+    "box_ap50": 0.851,
+    "box_ap50_95": 0.62,
+    "mask_ap50": 0.848,
+    "mask_ap50_95": 0.577
+  },
+  {
+    "format": "OpenVINO INT8",
+    "size_mb": 4.1,
+    "ms_per_image": 31.5,
+    "fps": 31.8,
+    "box_ap50": 0.851,
+    "box_ap50_95": 0.613,
+    "mask_ap50": 0.85,
+    "mask_ap50_95": 0.576
+  }
+]

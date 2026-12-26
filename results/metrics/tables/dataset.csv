@@ -1,0 +1,4 @@
+split,images,instances,Pothole,Manhole,Unmarked Bump
+train,2690,10338,10272,40,26
+valid,300,566,560,5,1
+test,354,579,561,1,17

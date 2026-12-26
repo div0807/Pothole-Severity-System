@@ -1,0 +1,26 @@
+# Core: detection, severity, app
+ultralytics>=8.3.0
+streamlit>=1.35.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+transformers>=4.45.0
+
+# Geometry and severity model
+pyyaml>=6.0
+scipy>=1.10
+scikit-learn>=1.4
+
+# API and video
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+imageio-ffmpeg>=0.4.9    # plays the annotated video in the browser
+
+# Tests
+httpx>=0.27              # only for tests/test_api.py
+pytest>=8.0              # optional: python -m pytest tests -q
+
+# Optional: RF-DETR-Seg comparison (tools/train_rfdetr.py).
+# Install separately, then keep only opencv-python:
+#   pip install "rfdetr[train]==1.12.1"
