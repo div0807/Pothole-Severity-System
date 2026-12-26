@@ -103,7 +103,7 @@ No dedicated edge device was tested.
 
 ## Datasets and licences
 
-- v14 road segmentation dataset: <!-- TODO: add source link and licence -->
+- v14 road segmentation dataset: [Roboflow pothole-segmentation v14](https://universe.roboflow.com/gp-grakz/pothole-segmentation-g6hbh/dataset/14) (CC BY 4.0)
 - PothRGBD (Yurdakul and Tasdemir): [paper](https://arxiv.org/abs/2505.04207), [authors' data page](https://github.com/ymyurdakul/PData)
 - Earlier detection dataset: [Roboflow pothole-zejjf v1](https://universe.roboflow.com/potholedetection-xi4fs/pothole-zejjf/dataset/1) (ODbL v1.0)
 - Cross-dataset test: Annotated Water-Filled and Dry Potholes (Mendeley Data)
